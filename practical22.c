@@ -20,7 +20,7 @@ int main()
             lowest = marks[i];
     }
 
-    average = total / 5.0f;
+    average = total / 5.0;
 
     printf("Total = %d\n", total);
     printf("Average = %.2f\n", average);
