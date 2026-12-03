@@ -1,19 +1,15 @@
 #include <stdio.h>
-
-int globalValue = 100;
-
 int main()
 {
-    int age = 18;
-    float percentage = 87.5f;
+    int age = 19;
+    float marks = 89.5;
     char grade = 'A';
-    const float PI = 3.14f;
+    int year = 2026;
 
     printf("Age = %d\n", age);
-    printf("Percentage = %.1f\n", percentage);
+    printf("Marks = %.2f\n", marks);
     printf("Grade = %c\n", grade);
-    printf("PI = %.2f\n", PI);
-    printf("Global value = %d\n", globalValue);
+    printf("Year = %d\n", year);
 
     return 0;
 }
