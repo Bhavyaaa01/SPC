@@ -1,33 +1,48 @@
 #include <stdio.h>
-#include <ctype.h>
-
 int main()
 {
+    //part (i)
     char ch;
-    int number;
-
     printf("Enter an alphabet: ");
     scanf(" %c", &ch);
-    ch = (char)tolower((unsigned char)ch);
 
-    switch (ch) {
-        case 'a': case 'e': case 'i': case 'o': case 'u':
-            printf("Vowel\n");
+    switch(ch)
+    {
+        case 'a':
+        case 'e':
+        case 'i':
+        case 'o':
+        case 'u':
+        case 'A':
+        case 'E':
+        case 'I':
+        case 'O':
+        case 'U':
+            printf("It is a vowel");
             break;
+
         default:
-            if (ch >= 'a' && ch <= 'z')
-                printf("Consonant\n");
-            else
-                printf("Not an alphabet\n");
+            printf("It is a consonant");
     }
 
-    printf("Enter a number: ");
-    scanf("%d", &number);
+  //part (ii)
+    int n;
 
-    switch ((number > 0) - (number < 0)) {
-        case 1:  printf("Positive\n"); break;
-        case -1: printf("Negative\n"); break;
-        case 0:  printf("Zero\n"); break;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    switch(n > 0)
+    {
+        case 1:
+            printf("Positive number");
+            break;
+
+        case 0:
+            if(n < 0)
+                printf("Negative number");
+            else
+                printf("Zero");
+            break;
     }
 
     return 0;
