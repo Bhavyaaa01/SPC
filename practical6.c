@@ -1,27 +1,18 @@
 #include <stdio.h>
-
 int main()
 {
-    int a = 10, b = 3;
-    float x = 10.0f;
+    int a = 10, b = 5;
+    float x = 2.5;
     char ch = 'A';
-    short int small = 12;
-    long int large = 123456L;
-    unsigned int positive = 25;
 
-    printf("int size = %zu bytes\n", sizeof(int));
-    printf("float size = %zu bytes\n", sizeof(float));
-    printf("char size = %zu byte\n", sizeof(char));
-    printf("short int size = %zu bytes\n", sizeof(small));
-    printf("long int size = %zu bytes\n", sizeof(large));
-    printf("unsigned int size = %zu bytes\n", sizeof(positive));
+    printf("Size of int = %zu bytes\n", sizeof(a));
+    printf("Size of float = %zu bytes\n", sizeof(x));
+    printf("Size of char = %zu byte\n", sizeof(ch));
 
-    printf("Addition = %d\n", a + b);
+    printf("\nAddition = %d\n", a + b);
     printf("Subtraction = %d\n", a - b);
     printf("Multiplication = %d\n", a * b);
-    printf("Integer division = %d\n", a / b);
-    printf("Remainder = %d\n", a % b);
-    printf("Float division = %.2f\n", x / b);
+    printf("Division = %d\n", a / b);
 
     return 0;
 }
